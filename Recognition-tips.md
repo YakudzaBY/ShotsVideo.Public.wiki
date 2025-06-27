@@ -1,0 +1,2 @@
+Capture "Stand by" and "Your time is 12.34" on the video. This helps to recognize timer and bind video to score by Time.
+For the recognition put Camera Folders to Shooter, Shooter/Division or Squad folder to narrow down results, that can be found by recognized Time.
