@@ -2,3 +2,6 @@
 * [[Installation]]
   * [[Easy|Easy Installation]]
   * [[Smaller|Smaller Installation]]
+* [[Usage]]
+  * [[Preparation|Video Preparation]]
+  * [[Generation|Video Generation]]
