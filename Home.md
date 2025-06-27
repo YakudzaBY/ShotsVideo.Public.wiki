@@ -10,4 +10,4 @@ It helps to create videos of different kinds:
 
 # Usage
 1. [[Prepare Videos|Video preparation]]
-1. Run script/comand relevant to the video type you would like to generate.
+1. [[Run script/comand relevant to the video type you would like to generate|Video generation]].
