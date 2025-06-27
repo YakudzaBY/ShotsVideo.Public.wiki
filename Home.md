@@ -9,8 +9,5 @@ It helps to create videos of different kinds:
 1. [Whole Event for single shooter](https://www.youtube.com/watch?v=3g3UijN1ZB0&t=4s) (100% in CapCut, 70% in Davinci)
 
 # Usage
-1. Create a folder on your PC for an Event/Competition.
-1. Create a Results file.
-1. Create a subfolder per camera (for example IGO and Phone) and copy files from relevant cameras into it. Please check [[Recognition-tips]] to improve recognition success rate.
-1. Run Squad.py choosing Event folder. It would attempt to bind video to Score from Results. I.e. to recognize Shooter+Division+Stage.
+1. [[Prepare Videos|Video preparation]]
 1. Run script/comand relevant to the video type you would like to generate.
