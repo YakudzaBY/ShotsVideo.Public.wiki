@@ -2,3 +2,8 @@ ShotVideo automating video creation related to shooting sports, such an IPSC, ID
 It's a Windows Desktop application automating Video creation supporting
 1. [Davinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)
 1. [CapCut](https://www.capcut.com/my-edit?from_page=landing_page&start_tab=video) desktop version
+
+It helps to create videos of different kinds:
+1. [Single stage](https://www.youtube.com/shorts/6uvlp9JSs0c)
+1. [Single stage comparison](https://www.youtube.com/shorts/8RhOVv28g_M)
+1. [Whole Event for single shooter](https://www.youtube.com/watch?v=3g3UijN1ZB0&t=4s)
