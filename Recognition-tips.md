@@ -1,2 +1,2 @@
 Capture "Stand by" and "Your time is 12.34" on the video. This helps to recognize timer and bind video to score by Time.
-For the recognition put Camera Folders to Shooter, Shooter/Division or Squad folder to narrow down results, that can be found by recognized Time.
+If all videos relevant to single Shooter or Squad for the recognition put Camera Folders to Shooter, Shooter/Division or Squad folder to narrow down results, that can be found by recognized Time. I.e. camera folders into folder named as "{Last Name} {First Name}" or "{Squad Number}", which in turn should be in the Event Folder. For example "Event\9\Phone" or "Event\Yakutik Vitaly\Phone". This would help with recognition later.
