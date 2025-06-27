@@ -2,6 +2,10 @@
 * [[Installation]]
   * [[Easy|Easy Installation]]
   * [[Smaller|Smaller Installation]]
-* [[Usage]]
+* Usage
   * [[Preparation|Video Preparation]]
   * [[Generation|Video Generation]]
+* Video kinds
+  * [[Single Stage|Single Stage Video]]
+  * [[Comparison|Comparison Video]]
+  * [[Single Shooter Event|Single Shooter Event Video]]
