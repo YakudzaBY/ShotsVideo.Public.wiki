@@ -1,5 +1,6 @@
 Install
 1. [Davinci Resolve](https://www.blackmagicdesign.com/event/davinciresolvedownload) (or Studio if you have license)
+1. Run it. This will initialize scripts folder.
 1. [Anaconda Navigator](https://www.anaconda.com/products/navigator) to support Python scripts.
 
 Afterwards there are 2 ways to continue:
