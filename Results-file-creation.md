@@ -10,9 +10,10 @@ https://portal.ipscess.org/portal/match/bb7a9ea2-d265-4f11-875c-24ab5d22d238
 Atm you should be logged in online, so that system can read the results.
 
 # PDF
-If there are no results in either system - you can download **PDF's **instead.
+If there are no results in either system - you can download PDF's instead.
 There might be several files with different details, please name the as following:
-*Results.pdf
-*Catresults.pdf
-*Stageresults.pdf
-*Verify.pdf
+
+* Results.pdf
+* Catresults.pdf
+* Stageresults.pdf
+* Verify.pdf
