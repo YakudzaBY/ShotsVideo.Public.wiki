@@ -11,6 +11,7 @@
   * [[Stage Name]]
   * [[Shooter Name]]
   * [[Timer]]
+  * [[Splits]]
   * [[Results]]
   * [[Stage Graph]]
   * [[Event Graph]]
