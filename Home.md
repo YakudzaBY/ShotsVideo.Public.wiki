@@ -1,7 +1,7 @@
 ShotVideo automating video creation related to shooting sports, such an IPSC, IDPA etc.
 It helps to create videos of different kinds:
 
-|Video Type/Editor/Feature                                                         |Stage Name|Timer|Splits|Results|Stage Graph|Event Graph|
+|Video Type + Feature = Editor support                     |[[Stage Name]]|[[Timer]]|[[Splits]]|[[Results]]|[[Stage Graph]]|[[Event Graph]]|
 | ---                                                                              |---       |---  |---   |---    |---        |---        |
 |[Single stage](https://www.youtube.com/shorts/6uvlp9JSs0c)                        |All       |All  |All   |All    |CapCut     |N/A        |
 |[Single stage comparison](https://www.youtube.com/shorts/8RhOVv28g_M)             |All       |All  |All   |All    |CapCut     |N/A        |
