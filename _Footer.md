@@ -1,0 +1,1 @@
+For any question please feel free to [create new issue](https://github.com/YakudzaBY/ShotsVideo.Public/issues). Such format would help me to track them and share the knowledge between different users in case of same issues. 
