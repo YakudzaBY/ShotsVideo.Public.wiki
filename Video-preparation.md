@@ -1,4 +1,23 @@
+# Prepared
+Prepared videos have following files structure
+* **Event**
+  * Results.url
+  * **Shooter** _(for example "Yakutik Vitaly")_
+    * **Division** _(abbreviation, for example "PCCO")_
+      * **Camera**
+        * 01.mp4 _(file name corresponds to stage Number)_
+        * 02.mp4
+        * ...
+        * 11.mp4
+      * **Camera 2**
+        * 02.mp4
+        * ....
+        * 12.mp4
+You can do this manually, or run automatic preparation tool as described below.
+
+# Preparation
 1. Create a folder on your PC for an Event/Competition.
 1. Create a [[Results file|Results file creation]].
 1. Create a subfolder per camera (for example IGO and Phone) and copy files from relevant cameras into it. Please check [[Recognition-tips]] to improve recognition success rate.
 1. Run [Utility\Prepare.py](https://github.com/YakudzaBY/DavinciScripts/blob/main/Utility/Prepare.py) choosing Event folder. It would attempt to bind video to Score from Results. I.e. to recognize Shooter+Division+Stage.
+Some of the videos might not be automatically recognized and would require manual preparation.
