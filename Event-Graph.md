@@ -1,0 +1,1 @@
+Shows Event results for Shooter and top 2 rivals after current stage.
