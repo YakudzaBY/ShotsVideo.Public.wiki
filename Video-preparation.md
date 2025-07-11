@@ -2,8 +2,8 @@
 Prepared videos have following files structure
 * **Event**
   * Results.url
-  * **Shooter** _(for example "Yakutik Vitaly")_
-    * **Division** _(abbreviation, for example "PCCO")_
+  * **Shooter 1** _(for example "Yakutik Vitaly")_
+    * **Division 1** _(abbreviation, for example "PCCO")_
       * **Camera**
         * 01.mp4 _(file name corresponds to stage Number)_
         * 02.mp4
@@ -13,6 +13,10 @@ Prepared videos have following files structure
         * 02.mp4
         * ....
         * 12.mp4
+    * **Divison 2** _(for example PO)_
+      * ...
+  * **Shooter 2**
+
 You can do this manually, or run automatic preparation tool as described below.
 
 # Preparation
